@@ -1,0 +1,32 @@
+[
+  {
+    "round": 1,
+    "war": 0.15,
+    "uar": 0.2222,
+    "num_clients": 3
+  },
+  {
+    "round": 2,
+    "war": 0.15,
+    "uar": 0.1667,
+    "num_clients": 3
+  },
+  {
+    "round": 3,
+    "war": 0.1,
+    "uar": 0.1111,
+    "num_clients": 3
+  },
+  {
+    "round": 4,
+    "war": 0.05,
+    "uar": 0.1667,
+    "num_clients": 3
+  },
+  {
+    "round": 5,
+    "war": 0.2,
+    "uar": 0.2,
+    "num_clients": 3
+  }
+]

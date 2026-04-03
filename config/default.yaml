@@ -1,0 +1,29 @@
+# 默认超参数配置
+
+model:
+  num_classes: 7
+  hidden_size: 256
+  num_layers: 2
+  dropout: 0.5
+  pretrained: false  # 设为 true 可使用 ImageNet 预训练权重
+
+data:
+  data_dir: data       # 数据集根目录
+  num_frames: 16       # 每个视频采样帧数
+  noise_rate: 0.3      # PLL 候选标签噪声率（0=无噪声）
+  use_face_detector: false
+  batch_size: 8
+
+federated:
+  num_clients: 5       # 客户端数量
+  num_rounds: 20       # 联邦训练轮次
+  local_epochs: 5      # 每轮本地训练 epoch 数
+  fraction_fit: 1.0    # 每轮参与的客户端比例
+
+training:
+  lr: 0.001
+  weight_decay: 0.0001
+  device: cpu          # 'cpu' 或 'cuda'
+
+results:
+  results_dir: results
